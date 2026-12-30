@@ -110,6 +110,10 @@ powershell -STA -ExecutionPolicy Bypass -File .\tests\test-shortcuts.ps1
 
 Exit StayDesk first and leave the keyboard and mouse alone while they run. They switch your desktops and press keys for about 45 seconds in total, move only their own windows, and return to the desktop you started on. The engine test simulates plugging in a display, so you don't need one. It needs at least three virtual desktops.
 
+## Credits
+
+Made by [SasithIM](https://github.com/SasithIM) with [Claude](https://claude.com/claude-code), Anthropic's AI assistant, which wrote the code.
+
 ## License
 
 [MIT](LICENSE)
